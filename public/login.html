@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - E Gram Panchayat</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="login-container">
+    <h2>Login</h2>
+
+    <form id="loginForm">
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="password" id="password" placeholder="Password" required>
+
+        <select id="role" required>
+            <option value="">Select Role</option>
+            <option value="user">User</option>
+            <option value="staff">Staff</option>
+            <option value="admin">Officer/Admin</option>
+        </select>
+
+        <button type="submit">Login</button>
+    </form>
+</div>
+
+</div>  <!-- end of login container -->
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script src="js/firebaseConfig.js"></script>
+<script src="js/logger.js"></script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>
+

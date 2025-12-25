@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<h2>Admin / Officer Dashboard</h2>
+
+<div>
+    <input type="text" id="serviceName" placeholder="Service Name">
+    <input type="text" id="serviceDesc" placeholder="Service Description">
+    <button onclick="addService()">Add Service</button>
+</div>
+
+<hr>
+
+<div id="applications"></div>
+<h2>Admin / Officer Dashboard</h2>
+
+<button onclick="logout()">Logout</button>
+
+<div>
+    <input type="text" id="serviceName" placeholder="Service Name">
+    <input type="text" id="serviceDesc" placeholder="Service Description">
+    <button onclick="addService()">Add Service</button>
+</div>
+
+<div id="applications"></div>
+
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+<script src="js/firebaseConfig.js"></script>
+<script src="js/logger.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/logout.js"></script>    
+
+</body>
+</html>
+
